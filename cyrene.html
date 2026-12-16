@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Cyrene 💜</title>
+
+    <style>
+
+        /* WEBSITE BACKGROUND */
+        body {
+            background: linear-gradient(
+                135deg,
+                #d8b4fe,
+                #a78bfa,
+                #7c3aed
+            );
+
+            font-family: Arial, sans-serif;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+
+        /* MAIN CONTAINER */
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 25px;
+            width: 300px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        /* TITLE */
+        h1 {
+            color: #8b5cf6;
+        }
+
+        p {
+            color: #777;
+        }
+
+        /* BUTTON */
+        button {
+            background: #8b5cf6;
+            color: white;
+
+            border: none;
+            padding: 15px 30px;
+            border-radius: 30px;
+
+            font-size: 16px;
+            cursor: pointer;
+
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #6d28d9;
+            transform: scale(1.1);
+        }
+
+        /* HIDDEN MESSAGE */
+        #message {
+            display: none;
+            color: #8b5cf6;
+            margin-top: 25px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Hello, Beautiful Cyrene! 💜</h1>
+
+        <p>I have something special for you...</p>
+
+        <button onclick="showMessage()">
+            Click Me 🌷
+        </button>
+
+        <div id="message">
+
+            <h2>You are Special! 💗</h2>
+
+            <p>
+                I hope this little surprise
+                makes you smile today.
+
+                You deserve beautiful things
+                in this world! 🌸
+            </p>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        // FUNCTION WHEN BUTTON IS CLICKED
+
+        function showMessage() {
+
+            let message = document.getElementById("message");
+
+            message.style.display = "block";
+
+        }
+
+    </script>
+
+</body>
+
+</html>
